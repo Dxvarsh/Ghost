@@ -14,11 +14,11 @@ Ghost is a small Windows overlay for interviews, calls and meetings. It listens,
 - **Answers when they stop.** The first words usually appear about a second after the question ends.
 - **Knows your resume.** Questions about you are answered from the resume and job description you add.
 - **Shorter or More detail** rewrites the answer on screen.
-- **Trains you first.** Read an answer aloud and see which words Ghost did not catch, or answer in your own words and get feedback.
+- **Trains you first.** A practice interview where each question follows from your last answer. Read an answer aloud or use your own words, stop when you like, and get one report at the end.
 - **Reads your screen** when you ask it to.
 - **Keeps a history** on your PC, with a report for each session and export to a text file.
 
-![Training: a question, an answer to read aloud, and a word to say again](images/training.png)
+![Training: a question that follows from the last answer, an answer to read aloud, and what Ghost heard](images/training.png)
 
 ## Install
 
